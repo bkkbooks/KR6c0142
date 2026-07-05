@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0142_000.yaml, hash: 'sha256:543f14efd021195d080862c5b4e0891251135a34bbdb6e75eebc61b59062c8e6'}
-  - {seq: 1, filename: KR6c0142_001.yaml, hash: 'sha256:1ab48b9ebc2c24983514bb585b34cbfe8c012e37a0caec34f7df38d379e140fb'}
+  - {seq: 1, filename: KR6c0142_001.yaml, hash: 'sha256:049223d38a429746039a51ccd83522cc03e98da003a12af7ab663b023e5b1c8a'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6c0142_001.markers.yaml, hash: 'sha256:d4bbb951ccd9586947efdee89cae7b9610d8bc7641f71317cf85f366dada15a3'}
+  - {seq: 0, role: markers, filename: assets/KR6c0142_000.markers.yaml, hash: 'sha256:27614eb7ecbdbd90d7caf800e9ff1f0aeb661b5fe5eecd51d7eab5c125a2a64b'}
+  - {seq: 1, role: markers, filename: assets/KR6c0142_001.markers.yaml, hash: 'sha256:b2dab9d231e56df1c4a90f867d0a05697db3748a7bd34d9bf01626850d6d76ee'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 般若波羅蜜多心經疏
   type: juan
   level: 1
-hash: sha256:e16137daae28ffed517f66099ff0644a7dbff72c6f55d57741d7d800fbf5f9e1
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:ddc767e07aaef148e3d167d96e339ee5337cef5b8b0d8289699d9821438f73e0
